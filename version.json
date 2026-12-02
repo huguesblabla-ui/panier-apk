@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.1",
-  "url": "https://github.com/huguesblabla-ui/panier-apk/releases/download/v0.2.1/panier-0.2.1.apk",
-  "sha256": "dda91950804240c7961be3f24550efa843a6afba2de3ef2e094416c47e0980ff",
-  "notes": "Version optimisée (release) : appli plus légère et plus rapide, corrections de synchro et de partage."
+  "versionCode": 4,
+  "versionName": "0.3.0",
+  "url": "https://github.com/huguesblabla-ui/panier-apk/releases/download/v0.3.0/panier-0.3.0.apk",
+  "sha256": "de54e7d4889a36274d74959308d45b7115255b6a84f7dfa6e6fea417e08aea32",
+  "notes": "Ma cuisine (équipements, air fryer), À cuisiner : chaque liste a ses recettes, partagées avec la liste."
 }
